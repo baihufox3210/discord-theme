@@ -1,0 +1,8 @@
+{
+  "name": "Global Wallpaper",
+  "description": "Shows the theme's wallpaper behind every screen, not only chat.",
+  "authors": [{ "name": "baihu" }],
+  "main": "index.js",
+  "hash": "22549c471186692d4c583760acaa1a296de564b3002c94ddcba84737032d48d4",
+  "vendetta": { "icon": "ic_image" }
+}
