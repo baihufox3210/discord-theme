@@ -1,0 +1,434 @@
+{
+  "name": "Tokyo Night",
+  "description": "Tokyo Night-based theme for Revenge.",
+  "authors": [
+    {
+      "name": "baihu"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#c0caf5"
+    ],
+    "HEADER_SECONDARY": [
+      "#a9b1d6"
+    ],
+    "TEXT_NORMAL": [
+      "#c0caf5"
+    ],
+    "TEXT_MUTED": [
+      "#a9b1d6"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#7aa2f7"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#7dcfff"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#7aa2f7"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#2f3549"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#16161e"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1a1b26"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#24283b"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#24283b"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#7aa2f7"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#16161e"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#16161e"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#16161e"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#24283b"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#2f3549"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#7aa2f7"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#f7768e"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#3d59a1"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#c49a5a"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#16161e"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#414868"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#414868"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#24283b"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
+      "#a9b1d6"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#a9b1d6"
+    ],
+    "TEXT_LINK": [
+      "#7aa2f7"
+    ],
+    "TEXT_DANGER": [
+      "#f7768e"
+    ],
+    "KEYBOARD": [
+      "#24283b"
+    ],
+    "CHANNEL_ICON": [
+      "#c0caf5"
+    ],
+    "CHAT_BACKGROUND": [
+      "#24283b"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#24283b"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#16161e"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#24283b"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#7aa2f7"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#16161e"
+    ],
+    "BG_BACKDROP": [
+      "#16161e73"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#c0caf5",
+    "PRIMARY_200": "#c0caf5",
+    "PRIMARY_230": "#2f3549",
+    "PRIMARY_300": "#414868",
+    "PRIMARY_360": "#a9b1d6",
+    "PRIMARY_400": "#414868",
+    "PRIMARY_500": "#1a1b26",
+    "PRIMARY_600": "#16161e",
+    "PRIMARY_630": "#1a1b26",
+    "PRIMARY_645": "#ff9e64",
+    "PRIMARY_660": "#1a1b26",
+    "PRIMARY_700": "#24283b",
+    "PRIMARY_800": "#1a1b26",
+    "BRAND_260": "#ff9e64",
+    "BRAND_360": "#c0caf5",
+    "BRAND_500": "#ff9e64",
+    "BRAND_560": "#414868",
+    "YELLOW_300": "#ff9e64",
+    "GREEN_600": "#c0caf5",
+    "RED_400": "#f7768e",
+    "WHITE_500": "#c0caf5",
+    "PLUM_1": "#a9b1d6",
+    "PLUM_10": "#a9b1d6",
+    "PLUM_11": "#1a1b26",
+    "PLUM_13": "#1a1b26",
+    "PLUM_15": "#24283b",
+    "PLUM_16": "#3d59a1",
+    "PLUM_17": "#16161e",
+    "PLUM_18": "#24283b",
+    "PLUM_19": "#c49a5a",
+    "PLUM_20": "#1a1b26",
+    "PLUM_21": "#1a1b26",
+    "PLUM_22": "#24283b",
+    "PLUM_24": "#2f3549",
+    "PLUM_25": "#a9b1d6",
+    "PLUM_3": "#c0caf5",
+    "PLUM_4": "#1a1b26",
+    "PLUM_6": "#c0caf5",
+    "PLUM_9": "#a9b1d6",
+    "GREEN_100": "#9ece6a",
+    "GREEN_130": "#9ece6a",
+    "GREEN_160": "#9ece6a",
+    "GREEN_200": "#9ece6a",
+    "GREEN_230": "#9ece6a",
+    "GREEN_260": "#9ece6a",
+    "GREEN_300": "#9ece6a",
+    "GREEN_330": "#9ece6a",
+    "GREEN_345": "#9ece6a",
+    "GREEN_360": "#ff9e64",
+    "GREEN_400": "#9ece6a",
+    "GREEN_430": "#9ece6a",
+    "GREEN_460": "#9ece6a",
+    "GREEN_500": "#9ece6a",
+    "GREEN_530": "#9ece6a",
+    "GREEN_560": "#9ece6a",
+    "GREEN_630": "#9ece6a",
+    "GREEN_660": "#9ece6a",
+    "GREEN_700": "#9ece6a",
+    "GREEN_730": "#9ece6a",
+    "GREEN_760": "#9ece6a",
+    "GREEN_800": "#9ece6a",
+    "GREEN_830": "#9ece6a",
+    "GREEN_860": "#9ece6a",
+    "GREEN_900": "#9ece6a",
+    "GUILD_BOOSTING_PINK": "#f7768e",
+    "GUILD_BOOSTING_PURPLE": "#7aa2f7",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#7aa2f7",
+    "RED_260": "#f7768e",
+    "RED_300": "#f7768e",
+    "RED_330": "#f7768e",
+    "RED_345": "#f7768e",
+    "RED_360": "#f7768e",
+    "RED_430": "#f7768e",
+    "RED_460": "#f7768e",
+    "RED_500": "#f7768e",
+    "RED_530": "#f7768e",
+    "RED_560": "#f7768e",
+    "RED_600": "#f7768e",
+    "RED_630": "#f7768e",
+    "RED_660": "#f7768e",
+    "RED_700": "#f7768e",
+    "YELLOW_100": "#e0af68",
+    "YELLOW_130": "#e0af68",
+    "YELLOW_160": "#e0af68",
+    "YELLOW_200": "#e0af68",
+    "YELLOW_230": "#e0af68",
+    "YELLOW_260": "#e0af68",
+    "YELLOW_330": "#e0af68",
+    "YELLOW_345": "#e0af68",
+    "YELLOW_360": "#e0af68",
+    "YELLOW_400": "#e0af68",
+    "YELLOW_430": "#e0af68",
+    "YELLOW_460": "#e0af68",
+    "YELLOW_500": "#e0af68",
+    "YELLOW_530": "#e0af68",
+    "YELLOW_560": "#e0af68",
+    "YELLOW_600": "#c0caf5",
+    "YELLOW_630": "#e0af68",
+    "YELLOW_660": "#e0af68",
+    "YELLOW_700": "#e0af68",
+    "YELLOW_730": "#e0af68",
+    "YELLOW_760": "#e0af68",
+    "YELLOW_800": "#e0af68",
+    "YELLOW_830": "#e0af68",
+    "YELLOW_860": "#e0af68",
+    "YELLOW_900": "#e0af68"
+  },
+  "plus": {
+    "version": "0",
+    "iconpack": "rosiecord-plumpy",
+    "customOverlays": true,
+    "icons": {
+      "AccessibilityIcon": "#a9b1d6",
+      "account": "#1a1b26",
+      "add": "#9ece6a",
+      "android-close": "#f7768e",
+      "ArrowAngleLeftUpIcon": "#a9b1d6",
+      "arrow-down": "#7aa2f7",
+      "ArrowLargeLeftIcon": "#7aa2f7",
+      "arrow-sm-down": "#7aa2f7",
+      "AtIcon": "#f7768e",
+      "Audio": "#f7768e",
+      "back-icon": "#7aa2f7",
+      "CircleExclamationPointIcon": "#f7768e",
+      "ChannelNotificationIcon-primary": "#7aa2f7",
+      "ChannelNotificationIcon-secondary": "#f7768e",
+      "ChannelListMagnifyingGlassIcon": "#7aa2f7",
+      "ChatMarkUnreadIcon": "#a9b1d6",
+      "ChevronSmallDownIcon": "#7aa2f7",
+      "close": "#f7768e",
+      "copy": "#9ece6a",
+      "ClydeIcon": "#ff9e64",
+      "ic_search": "#7aa2f7",
+      "debug": "#1a1b26",
+      "Discord": "#ff9e64",
+      "down_arrow": "#7aa2f7",
+      "Friends": "#1a1b26",
+      "GlobeEarthIcon": "#1a1b26",
+      "GroupIcon": "#1a1b26",
+      "hub-invite": "#9ece6a",
+      "ic_accessibility_24px": "#9ece6a",
+      "ic_add_reaction_v2": "#9ece6a",
+      "ic_add_super_reaction": "#7aa2f7",
+      "ic_add_super_reaction_purple": "#7aa2f7",
+      "ic_arrow_back_24px": "#7aa2f7",
+      "ic_arrow_down": "#7aa2f7",
+      "ic_add_friend": "#9ece6a",
+      "ic_authed_apps_24px": "#9ece6a",
+      "ic_badge_staff": "#1a1b26",
+      "ic_ban_24px": "#f7768e",
+      "ic_behavior_24px": "#7aa2f7",
+      "ic_big_arrow_down": "#7aa2f7",
+      "ic_call_ended": "#f7768e",
+      "ic_chat_bubble_12px": "#a9b1d6",
+      "ic_chat_bubble_16px": "#a9b1d6",
+      "ic_chat_bubble_32px": "#a9b1d6",
+      "ic_check": "#9ece6a",
+      "ic_check__overlay": "#24283b",
+      "ic_chevron_down_24px": "#7aa2f7",
+      "ic_contact_sync": "#9ece6a",
+      "CopyIcon": "#9ece6a",
+      "ic_copy_id": "#9ece6a",
+      "ic_copy_message_link": "#9ece6a",
+      "ic_close": "#f7768e",
+      "ic_close_16px": "#f7768e",
+      "ic_close_18px": "#f7768e",
+      "ic_close_24px": "#f7768e",
+      "ic_crown_16px": "#e0af68",
+      "ic_discord": "#ff9e64",
+      "ic_dm": "#f7768e",
+      "ic_download_24px": "#9ece6a",
+      "ic_double_down_arrow": "#7aa2f7",
+      "ic_duplicate": "#9ece6a",
+      "ic_edit_20px": "#9ece6a",
+      "ic_edit_24px": "#9ece6a",
+      "ic_event_calendar": "#e0af68",
+      "ic_friends_list_24px": "#1a1b26",
+      "ic_friend_wave_24px": "#1a1b26",
+      "ic_gear": "#f7768e",
+      "ic_gif_24px": "#9ece6a",
+      "ic_gift": "#9ece6a",
+      "ic_gift_24px": "#9ece6a",
+      "ic_globe_24px": "#ff9e64",
+      "ic_group_dm": "#1a1b26",
+      "ic_group_edit_18px": "#9ece6a",
+      "ic_header_members_add_24px": "#9ece6a",
+      "ic_help_24px": "#a9b1d6",
+      "ic_home_event": "#e0af68",
+      "ic_image": "#7aa2f7",
+      "ic_info_24px": "#e0af68",
+      "ic_invite": "#9ece6a",
+      "ic_jump_to_bottom_24px": "#7aa2f7",
+      "ic_launch": "#7aa2f7",
+      "ic_link": "#9ece6a",
+      "ic_link_24px": "#9ece6a",
+      "ic_locale_24px": "#e0af68",
+      "ic_logout_24px": "#f7768e",
+      "ic_mark_unread": "#f7768e",
+      "ic_members": "#1a1b26",
+      "ic_members_24px": "#1a1b26",
+      "ic_mention_24px": "#f7768e",
+      "ic_mention_user": "#f7768e",
+      "ic_message_copy": "#9ece6a",
+      "ic_message_delete": "#f7768e",
+      "ic_message_edit": "#9ece6a",
+      "ic_message_pin": "#a9b1d6",
+      "ic_mic_neutral": "#7aa2f7",
+      "ic_mic_muted_neutral": "#f7768e",
+      "ic_minimize": "#7aa2f7",
+      "ic_monitor_24px": "#9ece6a",
+      "ic_my_account_24px": "#1a1b26",
+      "ic_new_pins": "#f7768e",
+      "ic_new_pins__overlay": "#f7768e",
+      "ic_notification_settings": "#7aa2f7",
+      "ic_notification_settings_24px": "#7aa2f7",
+      "ic_notification_settings__overlay": "#f7768e",
+      "ic_pencil_24px": "#9ece6a",
+      "ic_person_add": "#9ece6a",
+      "ic_person_add_18px": "#9ece6a",
+      "ic_person_waving": "#1a1b26",
+      "ic_phonelink_24px": "#9ece6a",
+      "ic_privacy_24px": "#f7768e",
+      "ic_progress_wrench_24px": "#ff9e64",
+      "ic_profile_24px": "#1a1b26",
+      "ic_qr_code_24px": "#ff9e64",
+      "ic_radio_circle_checked": "#9ece6a",
+      "ic_radio_circle_checked__overlay": "#24283b",
+      "ic_radio_square_24px": "#9ece6a",
+      "ic_radio_square_checked_24px": "#9ece6a",
+      "ic_radio_square_checked_24px__overlay": "#24283b",
+      "ic_reactions_white_16px": "#9ece6a",
+      "ic_reply_24px": "#e0af68",
+      "ic_report_message": "#f7768e",
+      "ic_robot_24px": "#7aa2f7",
+      "ic_selection_checked_24px": "#9ece6a",
+      "ic_selection_checked_24px__overlay": "#24283b",
+      "ic_selection_none_24px": "#9ece6a",
+      "ic_search_24px": "#7aa2f7",
+      "ic_search_items_24px": "#7aa2f7",
+      "ic_settings": "#f7768e",
+      "ic_settings_boost_24px": "#e0af68",
+      "ic_settings_white_24px": "#f7768e",
+      "ic_settings_grey_24px": "#f7768e",
+      "ic_show_password": "#f7768e",
+      "ic_soundboard": "#7aa2f7",
+      "ic_soundboard_muted": "#f7768e",
+      "ic_spotify_white_16px": "#9ece6a",
+      "ic_star_filled": "#a9b1d6",
+      "ic_sticker_24px": "#f7768e",
+      "ic_sync_24px": "#9ece6a",
+      "ic_text_channel_nsfw_16px": "#f7768e",
+      "ic_text_image_24px": "#7aa2f7",
+      "ic_theme_24px": "#7aa2f7",
+      "ic_trash_filled": "#f7768e",
+      "ic_trash_filled_16px": "#f7768e",
+      "ic_voice_settings_24px": "#1a1b26",
+      "ic_warning_24px": "#f7768e",
+      "icon-call": "#f7768e",
+      "icon-invite": "#9ece6a",
+      "icon-qs-links": "#9ece6a",
+      "icon-search": "#7aa2f7",
+      "img_account_sync_spotify_white": "#9ece6a",
+      "img_help_icon": "#a9b1d6",
+      "img_no_results_dark_theme": "#7aa2f7",
+      "KeyIcon": "#f7768e",
+      "LanguageIcon": "#e0af68",
+      "LinkIcon": "#9ece6a",
+      "MagnifyingGlassIcon": "#7aa2f7",
+      "member_list_badge_16px": "#e0af68",
+      "Messages": "#a9b1d6",
+      "nav_header_connect": "#e0af68",
+      "pencil": "#9ece6a",
+      "PencilIcon": "#9ece6a",
+      "PhoneCallIcon": "#f7768e",
+      "pipit": "#7aa2f7",
+      "ScreenIcon": "#9ece6a",
+      "settings": "#f7768e",
+      "SettingsIcon": "#f7768e",
+      "search": "#7aa2f7",
+      "Search": "#7aa2f7",
+      "ShieldIcon": "#f7768e",
+      "stack-nav-back": "#7aa2f7",
+      "stack-nav-close": "#f7768e",
+      "star": "#e0af68",
+      "StarOutlineIcon": "#f7768e",
+      "StatusMobileOnline": "#9ece6a",
+      "StatusIdle": "#e0af68",
+      "StatusDND": "#f7768e",
+      "StatusOffline": "#1a1b26",
+      "StatusOnline": "#9ece6a",
+      "StatusStreaming": "#7aa2f7",
+      "trash": "#f7768e",
+      "TrashIcon": "#f7768e",
+      "TriangleExclamationPointIcon": "#f7768e",
+      "ThreadIcon": "#9ece6a",
+      "toast_copy_link": "#9ece6a",
+      "toast_copy_message": "#9ece6a",
+      "toast_image_saved": "#9ece6a",
+      "WrenchIcon": "#1a1b26"
+    }
+  }
+}
