@@ -72,7 +72,7 @@
       "#3d59a1"
     ],
     "BACKGROUND_MODIFIER_SELECTED": [
-      "#c49a5a"
+      "#2f3549"
     ],
     "BACKGROUND_MODIFIER_ACCENT": [
       "#171721"
@@ -139,15 +139,15 @@
     "PRIMARY_500": "#1a1b26",
     "PRIMARY_600": "#171721",
     "PRIMARY_630": "#1a1b26",
-    "PRIMARY_645": "#ff9e64",
+    "PRIMARY_645": "#24283b",
     "PRIMARY_660": "#1a1b26",
     "PRIMARY_700": "#24283b",
     "PRIMARY_800": "#1a1b26",
-    "BRAND_260": "#ff9e64",
+    "BRAND_260": "#7dcfff",
     "BRAND_360": "#c0caf5",
-    "BRAND_500": "#ff9e64",
+    "BRAND_500": "#7aa2f7",
     "BRAND_560": "#414868",
-    "YELLOW_300": "#ff9e64",
+    "YELLOW_300": "#e0af68",
     "GREEN_600": "#c0caf5",
     "RED_400": "#f7768e",
     "WHITE_500": "#c0caf5",
@@ -159,7 +159,7 @@
     "PLUM_16": "#3d59a1",
     "PLUM_17": "#171721",
     "PLUM_18": "#24283b",
-    "PLUM_19": "#c49a5a",
+    "PLUM_19": "#3d59a1",
     "PLUM_20": "#1a1b26",
     "PLUM_21": "#1a1b26",
     "PLUM_22": "#24283b",
@@ -178,7 +178,7 @@
     "GREEN_300": "#9ece6a",
     "GREEN_330": "#9ece6a",
     "GREEN_345": "#9ece6a",
-    "GREEN_360": "#ff9e64",
+    "GREEN_360": "#9ece6a",
     "GREEN_400": "#9ece6a",
     "GREEN_430": "#9ece6a",
     "GREEN_460": "#9ece6a",
