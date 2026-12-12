@@ -16,3 +16,4 @@ https://github.com/baihufox3210/discord-theme/raw/refs/heads/main/theme.json
 
 - Theme structure based on [Glorious Sunset](https://github.com/eeriemyxi/glorious-sunset) by myxi (MIT), which was adapted from the Ataraxia theme by ft.vodka.
 - Colour palette: [Tokyo Night](https://github.com/enkia/tokyo-night-vscode-theme) by enkia (MIT).
+- The wallpaper in `assets/` was supplied by the repo owner and is not covered by the MIT licence.

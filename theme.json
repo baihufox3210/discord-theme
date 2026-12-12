@@ -236,5 +236,10 @@
     "YELLOW_830": "#e0af68",
     "YELLOW_860": "#e0af68",
     "YELLOW_900": "#e0af68"
+  },
+  "background": {
+    "blur": 0,
+    "url": "https://raw.githubusercontent.com/baihufox3210/discord-theme/main/assets/background.jpg",
+    "alpha": 1
   }
 }
