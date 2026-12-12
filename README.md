@@ -12,10 +12,6 @@ Go to **Themes** under **Revenge** in **Settings**, tap (+), and paste:
 https://github.com/baihufox3210/discord-theme/raw/refs/heads/main/theme.json
 ```
 
-圖示顏色（`plus` 區塊）需要另外啟用 Themes+ 外掛才會生效。
-
-Icon colours in the `plus` block need the Themes+ plugin.
-
 ## Credits
 
 - Theme structure based on [Glorious Sunset](https://github.com/eeriemyxi/glorious-sunset) by myxi (MIT), which was adapted from the Ataraxia theme by ft.vodka.
